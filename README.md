@@ -51,6 +51,7 @@ Tools: `websearch`, `memory`, `calculator`, `time`, `random`, `files`, `edit`, `
 | `localmind code [folder]` | coding agent: reads and edits files, runs commands — after you approve |
 | `localmind serve [port]` | Ollama and OpenAI compatible API (default `11434`) |
 | `localmind -p "question"` | one answer and exit; works in pipes: `cat file \| localmind -p "summarize"` |
+| `/btw <question>` | a side question that neither stops the work nor enters the conversation |
 | `/rc` | keep chatting from your phone (QR code) |
 | `/plugin install all` | Telegram, Discord, Slack, Matrix, iMessage, Music, Podcasts, Notes, Pomodoro, Home Assistant, Calendar, System monitor, Translator |
 
@@ -67,12 +68,15 @@ Uninstall: `sh install.sh --uninstall`, or your system's uninstaller.
 
 ---
 
-### New in 1.1.1
+### New in 1.1.2
 
-- The welcome window stays on top and only the conversation scrolls (wheel, PgUp/PgDn; `/mouse off`).
-- The input box stays while the model answers — more messages queue up, Esc stops.
-- The AI can run a small script inside its answer (random picks, passwords, lists) and show the result.
-- The calculator is exact with huge numbers; integrals, derivatives, equations, statistics. New `/calc` command.
+- After the first message a slim bar with the chat title replaces the welcome.
+- Ctrl+O or /expand unfolds shortened output and opens pictures.
+- The AI draws and shows pictures with the LocalMind app model (1.9.2+).
+- /btw asks a side question without stopping the work or filling up the conversation.
+- Formulas are shown as readable text instead of raw LaTeX.
+- QR codes show whole, even in a small window; new /qr command, and the AI can show them too.
+- Suggestions appear only when they follow the conversation.
 
 
 ## Polski
@@ -107,15 +111,19 @@ Narzędzia: `websearch`, `pamięć`, `kalkulator`, `czas`, `losowanie`, `pliki`,
 | `localmind code [folder]` | agent do kodu: czyta i edytuje pliki, uruchamia polecenia — za Twoją zgodą |
 | `localmind serve [port]` | API zgodne z Ollamą i OpenAI (domyślnie `11434`) |
 | `localmind -p "pytanie"` | jedna odpowiedź i koniec; działa z potokiem: `cat plik \| localmind -p "streść"` |
+| `/btw <pytanie>` | pytanie na boku — nie przerywa pracy i nie trafia do rozmowy |
 | `/rc` | rozmowa dalej z telefonu (kod QR) |
 | `/plugin install all` | Telegram, Discord, Slack, Matrix, iMessage, Muzyka, Podcasty, Notatnik, Pomodoro, Home Assistant, Kalendarz, Monitor systemu, Tłumacz |
 
 `/help` pokazuje wszystkie polecenia.
 
-### Nowości w 1.1.1
+### Nowości w 1.1.2
 
-- Powitanie stoi na górze okna, przewija się sama rozmowa (kółko, PgUp/PgDn; `/mouse off`).
-- Pole na wiadomość nie znika w trakcie odpowiedzi — kolejne wiadomości czekają w kolejce, Esc przerywa.
-- AI potrafi napisać mały skrypt w odpowiedzi (losowanie, hasła, listy) i wstawić jego wynik.
-- Kalkulator liczy dokładnie ogromne liczby; całki, pochodne, równania, statystyka. Nowe polecenie `/calc`.
+- Po pierwszej wiadomości zamiast powitania jest cienki pasek z tytułem rozmowy.
+- Ctrl+O lub /expand rozwija skrócone fragmenty i otwiera obrazy.
+- AI rysuje i pokazuje obrazy modelem z aplikacji LocalMind (1.9.2+).
+- /btw — pytanie na boku, które nie przerywa pracy i nie trafia do rozmowy.
+- Wzory są czytelnym tekstem zamiast surowego LaTeX-a.
+- Kod QR widać w całości także w małym oknie; nowe /qr, AI też potrafi go pokazać.
+- Podpowiedzi pojawiają się tylko, gdy pasują do rozmowy.
 

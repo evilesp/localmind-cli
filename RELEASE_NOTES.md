@@ -1,16 +1,22 @@
 ## What’s new
 
-- The welcome window stays on top and only the conversation scrolls (wheel, PgUp/PgDn; /mouse off).
-- The input box stays while the model answers — more messages queue up, Esc stops.
-- The AI can run a small script inside its answer (random picks, passwords, lists) and show the result.
-- The calculator is exact with huge numbers; integrals, derivatives, equations, statistics. New /calc command.
+- After the first message a slim bar with the chat title replaces the welcome.
+- Ctrl+O or /expand unfolds shortened output and opens pictures.
+- The AI draws and shows pictures with the LocalMind app model (1.9.2+).
+- /btw asks a side question without stopping the work or filling up the conversation.
+- Formulas are shown as readable text instead of raw LaTeX.
+- QR codes show whole, even in a small window; new /qr command, and the AI can show them too.
+- Suggestions appear only when they follow the conversation.
 
 ## Co nowego
 
-- Powitanie stoi na górze okna, przewija się sama rozmowa (kółko, PgUp/PgDn; /mouse off).
-- Pole na wiadomość nie znika w trakcie odpowiedzi — kolejne wiadomości czekają w kolejce, Esc przerywa.
-- AI potrafi napisać mały skrypt w odpowiedzi (losowanie, hasła, listy) i wstawić jego wynik.
-- Kalkulator liczy dokładnie ogromne liczby; całki, pochodne, równania, statystyka. Nowe polecenie /calc.
+- Po pierwszej wiadomości zamiast powitania jest cienki pasek z tytułem rozmowy.
+- Ctrl+O lub /expand rozwija skrócone fragmenty i otwiera obrazy.
+- AI rysuje i pokazuje obrazy modelem z aplikacji LocalMind (1.9.2+).
+- /btw — pytanie na boku, które nie przerywa pracy i nie trafia do rozmowy.
+- Wzory są czytelnym tekstem zamiast surowego LaTeX-a.
+- Kod QR widać w całości także w małym oknie; nowe /qr, AI też potrafi go pokazać.
+- Podpowiedzi pojawiają się tylko, gdy pasują do rozmowy.
 
 ## Install / Instalacja
 
