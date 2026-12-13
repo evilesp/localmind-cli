@@ -1,20 +1,16 @@
 ## What’s new
 
-- Full-screen interface with the input pinned to the bottom of the terminal.
-- `localmind run <model>` is now a simple Ollama-like prompt; add tools and context size after the model: `localmind run qwen3:4b websearch,memory 32k`.
-- Models downloaded in the LocalMind desktop app (1.9.1+) show up in the CLI, MLX ones included.
-- `/pull` suggests every model: the built-in catalog plus all GGUF repositories on Hugging Face.
-- The installer makes `localmind` work from any folder.
-- The LARP panel is gone.
+- The welcome window stays on top and only the conversation scrolls (wheel, PgUp/PgDn; /mouse off).
+- The input box stays while the model answers — more messages queue up, Esc stops.
+- The AI can run a small script inside its answer (random picks, passwords, lists) and show the result.
+- The calculator is exact with huge numbers; integrals, derivatives, equations, statistics. New /calc command.
 
 ## Co nowego
 
-- Pełny ekran terminala, pole wpisywania na dole.
-- `localmind run <model>` to teraz proste okno jak w Ollamie; narzędzia i kontekst dopisujesz po modelu: `localmind run qwen3:4b websearch,pamięć 32k`.
-- Widać modele pobrane w aplikacji LocalMind (1.9.1+), także MLX.
-- `/pull` podpowiada wszystkie modele: katalog i repozytoria GGUF z Hugging Face.
-- Po instalacji `localmind` działa z każdego folderu.
-- Usunięty panel LARP.
+- Powitanie stoi na górze okna, przewija się sama rozmowa (kółko, PgUp/PgDn; /mouse off).
+- Pole na wiadomość nie znika w trakcie odpowiedzi — kolejne wiadomości czekają w kolejce, Esc przerywa.
+- AI potrafi napisać mały skrypt w odpowiedzi (losowanie, hasła, listy) i wstawić jego wynik.
+- Kalkulator liczy dokładnie ogromne liczby; całki, pochodne, równania, statystyka. Nowe polecenie /calc.
 
 ## Install / Instalacja
 

@@ -67,6 +67,14 @@ Uninstall: `sh install.sh --uninstall`, or your system's uninstaller.
 
 ---
 
+### New in 1.1.1
+
+- The welcome window stays on top and only the conversation scrolls (wheel, PgUp/PgDn; `/mouse off`).
+- The input box stays while the model answers — more messages queue up, Esc stops.
+- The AI can run a small script inside its answer (random picks, passwords, lists) and show the result.
+- The calculator is exact with huge numbers; integrals, derivatives, equations, statistics. New `/calc` command.
+
+
 ## Polski
 
 <p align="center"><img src="assets/demo-run.gif" alt="localmind run gemma3:4b — pobranie modelu i rozmowa" width="760"></p>
@@ -103,3 +111,11 @@ Narzędzia: `websearch`, `pamięć`, `kalkulator`, `czas`, `losowanie`, `pliki`,
 | `/plugin install all` | Telegram, Discord, Slack, Matrix, iMessage, Muzyka, Podcasty, Notatnik, Pomodoro, Home Assistant, Kalendarz, Monitor systemu, Tłumacz |
 
 `/help` pokazuje wszystkie polecenia.
+
+### Nowości w 1.1.1
+
+- Powitanie stoi na górze okna, przewija się sama rozmowa (kółko, PgUp/PgDn; `/mouse off`).
+- Pole na wiadomość nie znika w trakcie odpowiedzi — kolejne wiadomości czekają w kolejce, Esc przerywa.
+- AI potrafi napisać mały skrypt w odpowiedzi (losowanie, hasła, listy) i wstawić jego wynik.
+- Kalkulator liczy dokładnie ogromne liczby; całki, pochodne, równania, statystyka. Nowe polecenie `/calc`.
+
