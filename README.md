@@ -52,6 +52,11 @@ Tools: `websearch`, `memory`, `calculator`, `time`, `random`, `files`, `edit`, `
 | `localmind serve [port]` | Ollama and OpenAI compatible API (default `11434`) |
 | `localmind -p "question"` | one answer and exit; works in pipes: `cat file \| localmind -p "summarize"` |
 | `/btw <question>` | a side question that neither stops the work nor enters the conversation |
+| `/deep light\|hard` | think first (analysis, research), then work step by step and check |
+| `/forever <goal>` | endless work in small steps until `/stop` or Esc (`/plugin install forever`) |
+| `/summary` | a recap of the whole conversation (`/plugin install recap`) |
+| `/bot` | LocalBot, the everyday assistant (also `localmind bot`) |
+| typing while it works | the message is queued; press Enter on an empty line to send it now |
 | `/rc` | keep chatting from your phone (QR code) |
 | `/plugin install all` | Telegram, Discord, Slack, Matrix, iMessage, Music, Podcasts, Notes, Pomodoro, Home Assistant, Calendar, System monitor, Translator |
 
@@ -68,15 +73,14 @@ Uninstall: `sh install.sh --uninstall`, or your system's uninstaller.
 
 ---
 
-### New in 1.1.2
+### New in 1.2.0
 
-- After the first message a slim bar with the chat title replaces the welcome.
-- Ctrl+O or /expand unfolds shortened output and opens pictures.
-- The AI draws and shows pictures with the LocalMind app model (1.9.2+).
-- /btw asks a side question without stopping the work or filling up the conversation.
-- Formulas are shown as readable text instead of raw LaTeX.
-- QR codes show whole, even in a small window; new /qr command, and the AI can show them too.
-- Suggestions appear only when they follow the conversation.
+- The LocalBot assistant now works in the terminal too (/bot or `localmind bot`).
+- Keep typing while the model works: messages wait in a queue, Enter on an empty line sends right away.
+- /deep light|hard: analysis and research before the work, then step by step with a check.
+- /forever <goal> (plugin): endless work in small steps until /stop or Esc.
+- /summary (plugin): a recap of the whole conversation in a framed panel.
+- The AI opens pages in Chrome itself, clicks through them and reads the errors.
 
 
 ## Polski
@@ -112,18 +116,22 @@ Narzędzia: `websearch`, `pamięć`, `kalkulator`, `czas`, `losowanie`, `pliki`,
 | `localmind serve [port]` | API zgodne z Ollamą i OpenAI (domyślnie `11434`) |
 | `localmind -p "pytanie"` | jedna odpowiedź i koniec; działa z potokiem: `cat plik \| localmind -p "streść"` |
 | `/btw <pytanie>` | pytanie na boku — nie przerywa pracy i nie trafia do rozmowy |
+| `/deep light\|hard` | najpierw myśli (analiza, wyszukiwanie), potem pracuje po kroku i sprawdza |
+| `/forever <cel>` | praca bez końca małymi krokami do `/stop` albo Esc (`/plugin install forever`) |
+| `/summary` | streszczenie całej rozmowy (`/plugin install recap`) |
+| `/bot` | LocalBot, asystent na co dzień (też `localmind bot`) |
+| pisanie w trakcie pracy | wiadomość czeka w kolejce; Enter na pustym polu wysyła ją od razu |
 | `/rc` | rozmowa dalej z telefonu (kod QR) |
 | `/plugin install all` | Telegram, Discord, Slack, Matrix, iMessage, Muzyka, Podcasty, Notatnik, Pomodoro, Home Assistant, Kalendarz, Monitor systemu, Tłumacz |
 
 `/help` pokazuje wszystkie polecenia.
 
-### Nowości w 1.1.2
+### Nowości w 1.2.0
 
-- Po pierwszej wiadomości zamiast powitania jest cienki pasek z tytułem rozmowy.
-- Ctrl+O lub /expand rozwija skrócone fragmenty i otwiera obrazy.
-- AI rysuje i pokazuje obrazy modelem z aplikacji LocalMind (1.9.2+).
-- /btw — pytanie na boku, które nie przerywa pracy i nie trafia do rozmowy.
-- Wzory są czytelnym tekstem zamiast surowego LaTeX-a.
-- Kod QR widać w całości także w małym oknie; nowe /qr, AI też potrafi go pokazać.
-- Podpowiedzi pojawiają się tylko, gdy pasują do rozmowy.
+- LocalBot działa teraz także w terminalu (/bot albo `localmind bot`).
+- Piszesz dalej, gdy model pracuje — wiadomości czekają w kolejce, Enter na pustym polu wysyła od razu.
+- /deep light|hard: analiza i wyszukiwanie przed pracą, potem po kroku i ze sprawdzeniem.
+- /forever <cel> (wtyczka): praca bez końca małymi krokami do /stop albo Esc.
+- /summary (wtyczka): streszczenie całej rozmowy w panelu z ramką.
+- AI samo otwiera strony w Chrome, klika po nich i czyta błędy.
 

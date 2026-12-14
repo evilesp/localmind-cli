@@ -1,22 +1,20 @@
 ## What’s new
 
-- After the first message a slim bar with the chat title replaces the welcome.
-- Ctrl+O or /expand unfolds shortened output and opens pictures.
-- The AI draws and shows pictures with the LocalMind app model (1.9.2+).
-- /btw asks a side question without stopping the work or filling up the conversation.
-- Formulas are shown as readable text instead of raw LaTeX.
-- QR codes show whole, even in a small window; new /qr command, and the AI can show them too.
-- Suggestions appear only when they follow the conversation.
+- The LocalBot assistant now works in the terminal too (/bot or `localmind bot`).
+- Keep typing while the model works: messages wait in a queue, Enter on an empty line sends right away.
+- /deep light|hard: analysis and research before the work, then step by step with a check.
+- /forever <goal> (plugin): endless work in small steps until /stop or Esc.
+- /summary (plugin): a recap of the whole conversation in a framed panel.
+- The AI opens pages in Chrome itself, clicks through them and reads the errors.
 
 ## Co nowego
 
-- Po pierwszej wiadomości zamiast powitania jest cienki pasek z tytułem rozmowy.
-- Ctrl+O lub /expand rozwija skrócone fragmenty i otwiera obrazy.
-- AI rysuje i pokazuje obrazy modelem z aplikacji LocalMind (1.9.2+).
-- /btw — pytanie na boku, które nie przerywa pracy i nie trafia do rozmowy.
-- Wzory są czytelnym tekstem zamiast surowego LaTeX-a.
-- Kod QR widać w całości także w małym oknie; nowe /qr, AI też potrafi go pokazać.
-- Podpowiedzi pojawiają się tylko, gdy pasują do rozmowy.
+- LocalBot działa teraz także w terminalu (/bot albo `localmind bot`).
+- Piszesz dalej, gdy model pracuje — wiadomości czekają w kolejce, Enter na pustym polu wysyła od razu.
+- /deep light|hard: analiza i wyszukiwanie przed pracą, potem po kroku i ze sprawdzeniem.
+- /forever <cel> (wtyczka): praca bez końca małymi krokami do /stop albo Esc.
+- /summary (wtyczka): streszczenie całej rozmowy w panelu z ramką.
+- AI samo otwiera strony w Chrome, klika po nich i czyta błędy.
 
 ## Install / Instalacja
 
